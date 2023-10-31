@@ -1,4 +1,12 @@
-# Unreal Engine
+# Prerequisites
+## For Windows:
+
+## For Mac: 
+* Make sure you are using a modern OS system. The steps below were performed using Sonoma 14.0 on a 2019 16-inch MacBook Pro with 32 GB memory.
+* Update to the most current version of Xcode using the App Store. The steps below were performed using Xcode 15.0.1.
+
+
+# Installing Unreal Engine
 * Go to https://www.unrealengine.com/en-US/
 * Go to the ‘Products’ tab and select ‘Unreal Engine 5’
 
@@ -20,6 +28,17 @@
 
 ![Screenshot 2023-10-31 at 3 37 40 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/ea703e77-9189-4cc2-a607-f51a78571370)
 
+* Click the ‘Library’ tab at the top
+
+![Screenshot 2023-10-31 at 3 38 45 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/1f817643-3666-4ad7-bc6d-29d3d2ddb6f9)
+
+* Click the yellow plus next to ‘Engine Versions’ and select version which version you would like to install. (Windows users can install 5.1. Mac users should install version 5.3 or later to make it more compatible with Xcode.)
+
+![Screenshot 2023-10-31 at 3 39 29 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/d980cb80-42ef-466b-99f7-d6f07f3725a5)
+
+* Choose a location and install (larger install)
+* May pop up with other resources to install (prerequisites), accept to proceed with installation.
+* You can now launch Unreal Engine from the Epic Games launcher and create a new project.
 
 
 
