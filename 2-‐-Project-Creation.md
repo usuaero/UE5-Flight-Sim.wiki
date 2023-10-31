@@ -30,6 +30,11 @@
 
 ![Screenshot 2023-10-31 at 4 00 48 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/4e421b73-4e8d-47a2-8fab-473a14ddbb6a)
 
+## Note for Mac Users:
+* Xcode should automatically start and run some compilations/scripts. Once this is complete, Xcode should be linked to your project successfully.
+
+## All Users:
+
 * The first time your project opens it will have to compile shaders. This can take some time. Luckily, it only needs to do this once and subsequent openings will be much quicker.
 
 ![Screenshot 2023-10-31 at 4 01 28 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/58424ef3-41bb-492a-aff6-cc4d1b0c31f6)
@@ -40,6 +45,9 @@
 
 # Menu Overview
 
+# Basic Controls Overview
+
+# File Navigation
 
 
 
