@@ -1,5 +1,29 @@
-# Prerequisites
-* A Fortran compiler. We have developed MachLine using [gfortran](https://gcc.gnu.org/fortran/) on Linux. No other compilers have been tested.
+# Unreal Engine
+* Go to https://www.unrealengine.com/en-US/
+* Go to the ‘Products’ tab and select ‘Unreal Engine 5’
+
+![Screenshot 2023-10-31 at 3 35 29 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/c95386aa-f464-461e-bcc7-6985f4c3ca7f)
+
+* Scroll down and select ‘Download now.’
+
+![Screenshot 2023-10-31 at 3 36 09 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/69153fed-54da-44d3-97da-355bd7373450)
+
+* Select ‘Download launcher’
+
+![Screenshot 2023-10-31 at 3 36 35 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/8df03e42-6fd5-4fc8-9bee-df227232477f)
+
+* Make an Epic Games account or login with another method
+
+![Screenshot 2023-10-31 at 3 37 09 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/defabff4-7bb7-4a6b-9c35-5ad99a7e81cc)
+
+* Once logged in, click the ‘Unreal Engine’ tab on the left side
+
+![Screenshot 2023-10-31 at 3 37 40 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/ea703e77-9189-4cc2-a607-f51a78571370)
+
+
+
+
+chLine using [gfortran](https://gcc.gnu.org/fortran/) on Linux. No other compilers have been tested.
 * OpenMP (usually comes with gfortran) and make.
 * We recommend ParaView for data visualization. It can be downloaded [here](https://www.paraview.org).
 
