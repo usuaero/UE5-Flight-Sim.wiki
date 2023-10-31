@@ -5,8 +5,8 @@
 * Make sure you are using a modern OS system. The steps below were performed using Sonoma 14.0 on a 2019 16-inch MacBook Pro with 32 GB memory.
 * Update to the most current version of Xcode using the App Store. The steps below were performed using Xcode 15.0.1.
 
-
-# Installing Unreal Engine
+------------------------
+# Unreal Engine
 * Go to https://www.unrealengine.com/en-US/
 * Go to the ‘Products’ tab and select ‘Unreal Engine 5’
 
@@ -38,8 +38,26 @@
 
 * Choose a location and install (larger install)
 * May pop up with other resources to install (prerequisites), accept to proceed with installation.
-* You can now launch Unreal Engine from the Epic Games launcher and create a new project.
+* You have now successfully installed Unreal Engine and will be able to launch Unreal Engine from the Epic Games launcher to create projects.
 
+![Screenshot 2023-10-31 at 3 46 54 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/37d6b2c9-d0f0-4978-b744-68b00c2237c8)
+
+---------------------------------------
+# Cesium Plugin
+
+* In the Epic Games Launcher, go to the ‘Unreal Engine’ tab on the left side, then ‘Marketplace’ at the top.
+* Search for Cesium in the marketplace
+
+![Screenshot 2023-10-31 at 3 48 48 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/c6519f2b-c1b6-49d1-b917-a71d60199cbf)
+
+* Select ‘Cesium for Unreal’, then ‘Install to Engine.’
+
+![Screenshot 2023-10-31 at 3 49 20 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/37a15da4-f172-411b-b67b-e075b3ab945e)
+
+* Select the version of Unreal Engine that you’d like to install Cesium to (Should be 5.3 or later for Mac users).
+* You have now successfully installed the Cesium plugin.
+
+# Visual Studio
 
 
 chLine using [gfortran](https://gcc.gnu.org/fortran/) on Linux. No other compilers have been tested.
