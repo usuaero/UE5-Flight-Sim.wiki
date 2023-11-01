@@ -50,7 +50,7 @@ There are also many website that can be used to perform the conversion. For exam
 * We can change aspects of the model such as scale, rotation, and location from the details menu on the right side after clicking on the model.
 
 ------------------------
-# B. Scaling and Rotating the Model
+# B. Scaling and Rotating
 
 ------------------------
 # C. Model Appearance
