@@ -59,3 +59,34 @@
 
 ----------------------------------
 # D. Visual Studio
+
+* Go to https://visualstudio.microsoft.com/downloads/, and download Community free
+version of Visual Studio.
+
+![Screenshot 2023-11-01 at 1 33 00 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/833c248a-aa4b-4e97-9ebf-12a4ed6365b2)
+
+* Open the downloaded executable file and install the Visual Studio Installer.
+* This will automatically install the latest version of VS. Some features/plugins of Unreal Engine may depend on an earlier version of VS. If this is the case, install an older version, such as, VS 2019.
+
+![Screenshot 2023-11-01 at 1 33 50 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/c8b576b0-12f8-461d-88e9-70fb3bd98fcc)
+
+* Next, we need to add some features so be compatible with Unreal Engine.
+* Select ‘Modify’ on your installed version and check that the following settings are selected:
+
+![Screenshot 2023-11-01 at 1 34 53 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/d2259bbf-e171-4a74-8743-e8c648d0a45c)
+
+![Screenshot 2023-11-01 at 1 35 48 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/e076ae60-02b7-41c9-a24b-05ea47c91d58)
+
+![Screenshot 2023-11-01 at 1 36 04 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/051bdefd-eaf8-4c1d-a756-fcfe8ce69f63)
+
+![Screenshot 2023-11-01 at 1 36 16 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/ab439c5f-1a77-435f-8f1c-3205339c1595)
+
+
+
+
+
+
+
+
+
+
