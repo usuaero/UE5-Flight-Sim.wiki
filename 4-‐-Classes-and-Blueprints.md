@@ -137,10 +137,27 @@ In Visual Studio, rebuild by right clicking the name of your sim on the right-ha
 ![Screenshot 2023-11-01 at 2 22 41 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/bff932bf-6ba3-4987-94e7-6980d9bca46c)
 
 
-
-
-
-
-
 ------------------------
 # E. Example Tick Function
+
+Let’s create a function that moves the vehicle forward incrementally by some distance every time tick. Unreal Engine defaults to centimeters for its units. We will setup a function that is called every time tick and modifies the location of the vehicle.
+
+Let’s open our c++ file to implement our function. We will setup a function that is called ‘move_forward’ with the input ‘A’, which will be our amplitude, along with the input ‘loc’ which is the current location of our vehicle. The function will have the output ‘delta’ which is our changed location. The function is shown below along with the associated header file.
+
+![Screenshot 2023-11-01 at 2 24 36 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/3b142e5a-439a-45fd-b8ee-1abbf7f721f0)
+
+Rebuild the project and open the vehicle blueprint. We will insert our function node along with the ‘Get Actor Location’ and ‘Set Actor Location’ nodes. These nodes utilize vector variable types, therefore, to modify a single value of the vector, we must break it up. So, search for the ‘Break Vector 3f’ node and connect to the ‘Get Actor Location’ node.
+
+Connect the vector element you want to modify to your function; this depends on how your vehicle is oriented. In my coordinate system in the sim, y is the forward direction and will be the one I will modify.
+
+After modifying the vector element, we must combine it back into the vector. So, search for ‘Make Vector’. Combine the elements together and connect to the ‘Set Actor Location’ node. We will define our amplitude A on the function node itself and connect the blueprint as shown.
+
+![Screenshot 2023-11-01 at 2 25 38 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/75b3040d-29c8-4f1e-8367-6f05a8239b00)
+
+We will compile the blueprint and run the sim. Seeing that our vehicle moves increasingly by A with every time step.
+
+![Screenshot 2023-11-01 at 2 26 02 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/59a2e5d7-4282-4c7d-9818-e38aa1b6022f)
+
+
+
+
