@@ -102,9 +102,42 @@ Here, x0, y0, and z0 are the inputs, and x1, y1, and z1 are the outputs for the 
 ![Screenshot 2023-11-01 at 2 15 37 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/5d9b8d31-8ec1-4827-8217-9fb3899cb489)
 
 * After writing out our function, make sure to close your sim, if open, and save your c++ and header file then rebuild your project. This should take a decent while to finish, if the rebuild finishes within a few seconds, it did not rebuild correctly, so just rebuild again.
-For a reminder, rebuild by right clicking the name of your sim on the right-hand window and select
-‘Rebuild’
-. The terminal window at the bottom will show the message shown when complete.
+
+
+In Visual Studio, rebuild by right clicking the name of your sim on the right-hand window and select ‘Rebuild’. The terminal window at the bottom will show the message shown when complete.
+
+![Screenshot 2023-11-01 at 2 18 07 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/3e62226e-1925-45e8-886a-747c334771db)
+
+![Screenshot 2023-11-01 at 2 18 24 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/31ad780b-5fa2-4242-a8df-386eeedc01df)
+
+![Screenshot 2023-11-01 at 2 18 38 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/8a9f9f74-ed82-4546-a976-8350eac4bf00)
+
+* Once the rebuild is complete, you can open your Unreal sim and open your vehicle blueprint. Right click and either search for your function name or the ‘Flight sim’ category that we defined before.
+
+![Screenshot 2023-11-01 at 2 19 52 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/dbcbe905-cdba-49dd-9660-56a743263c0e)
+
+* Select your function and it will create a node with your specified inputs and outputs. We can test our function by connecting some ‘Print String’ nodes to our outputs.
+
+![Screenshot 2023-11-01 at 2 20 21 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/b7b2b5c6-f071-4a17-8358-95f3239ad670)
+
+* Since our outputs are floats and not strings, when we try to connect the outputs to the print node it will automatically add a converting node. Connect the flow lines to the ‘Begin Play’ event node. The finished blueprint is shown below. We can test our function by specifying different inputs on the node itself as shown.
+
+![Screenshot 2023-11-01 at 2 20 57 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/5bafe854-4777-4e82-9fec-ab2da9d84c01)
+
+* We can modify how our strings are printed by expanding the print node, where we can change the color and duration.
+
+![Screenshot 2023-11-01 at 2 21 33 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/f83fd3c4-9563-4029-a812-2e496565ccfa)
+
+* Remember to compile your blueprint, then run your sim. You’ll see your printed outputs at the top left of the screen.
+
+* Remember you must rebuild your Visual Studio or Xcode project every time you alter your C++ or header file.
+
+* Running your project should now look like this:
+
+![Screenshot 2023-11-01 at 2 22 41 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/bff932bf-6ba3-4987-94e7-6980d9bca46c)
+
+
+
 
 
 
