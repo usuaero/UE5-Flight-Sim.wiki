@@ -1,4 +1,4 @@
-# Starting a New Project
+# A. Starting a New Project
 
 * Launch UE (Unreal Engine) from the ‘Library’ tab in the Epic Games Launcher
 * Select: Games-> Blank-> C++
@@ -43,11 +43,14 @@
 
 ![Screenshot 2023-10-31 at 4 02 05 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/0e95d3e1-7e69-499c-9cab-f21db5c3746f)
 
-# Menu Overview
+------------------------
+# B. Menu Overview
 
-# Basic Controls Overview
+------------------------
+# C. Basic Controls Overview
 
-# File Navigation
+------------------------
+# D. File Navigation
 
 
 
