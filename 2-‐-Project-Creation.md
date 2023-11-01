@@ -46,17 +46,35 @@
 ------------------------
 # B. Menu Overview
 
+* The left-hand side menu is where you can add assets to your project such as actors and pawns.
+
+![Screenshot 2023-11-01 at 1 37 56 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/6a8f6757-2423-4d05-a26a-20505e9972b6)
+
+* The right-hand side menu is where you’ll find all your items that are apart of your sim. Clicking on an asset will bring up a details menu below.
+
+![Screenshot 2023-11-01 at 1 38 28 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/10cd41e6-88dc-431b-a740-cec9a99a2371)
+
+* At the top is the blueprint menu where you can open or edit blueprints or change your Gamemode Blueprint
+
+![Screenshot 2023-11-01 at 1 39 22 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/eaba9cf8-1e2e-44ec-b17e-5d18cfdba42f)
+
+
+
+
+
+
+
+
+
+
+
+
+
 ------------------------
 # C. Basic Controls Overview
 
 ------------------------
 # D. File Navigation
-
-
-
-
-
-
 
 
 
