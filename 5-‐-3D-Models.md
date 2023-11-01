@@ -1,7 +1,10 @@
-# Importing STL Models
+# A. Importing STL Models
 
-# Scaling and Rotating the Model
+------------------------
+# B. Scaling and Rotating the Model
 
-# Model Appearance
+------------------------
+# C. Model Appearance
 
-# Setting a Camera
+------------------------
+# D. Setting a Camera
