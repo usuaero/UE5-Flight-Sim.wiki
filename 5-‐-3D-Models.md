@@ -2,7 +2,7 @@
 
 * First, we find an F-16 model from Thingiverse.com and download.
 
-* Go to https://www.thingiverse.com/thing:4909278 and download the files.
+* Go to https://www.thingiverse.com/thing:4909278 and click on 'Download All Files'.
 
 ![Screenshot 2023-11-01 at 2 30 21 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/07551920-5e76-48b2-a027-68582576c72c)
 
