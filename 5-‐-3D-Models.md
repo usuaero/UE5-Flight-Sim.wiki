@@ -39,11 +39,56 @@ There are also many website that can be used to perform the conversion. For exam
 
 * Drag the .glb file into this folder. 
 
+![Screenshot 2023-11-01 at 2 44 22 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/81d7eaee-2066-412a-861a-939b8c70b484)
+
+* Once it appears in that folder, double-click on the image of the F-16 in that folder to edit and view the model.
+
+* Select the viewport tab to see the model in the blueprint.
+
+![Screenshot 2023-11-01 at 2 46 15 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/22b746d3-172a-4da6-9226-e5e77b505320)
+
+* We can change aspects of the model such as scale, rotation, and location from the details menu on the right side after clicking on the model.
+
 ------------------------
 # B. Scaling and Rotating the Model
 
 ------------------------
 # C. Model Appearance
+
+* We can change the appearance of the model by using a material.
+* To create a material. Open the content browser with CTRL + Space bar.
+* Right click in the window and select ‘Material’ under ‘Create Basic Asset’, then rename.
+
+![Screenshot 2023-11-01 at 2 47 30 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/b15bce7f-666e-47c3-9d73-af5d288d6ace)
+
+* Go back to the ‘Materials’ section in our model detail window and select our new material from the drop-down menu.
+
+![Screenshot 2023-11-01 at 2 48 02 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/1a2bb812-d7ca-42ef-a1e1-9b47d1b1185c)
+
+* Our model now has the appearance of our new material. To edit our material, open the material by opening the Content browser again and double clicking on the material.
+
+* This will open a new window for the material. Right click in the grid and search ‘Constant3Vector’ then select.
+
+![Screenshot 2023-11-01 at 2 48 34 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/c69deee9-e269-40c5-97ce-a0414d10d012)
+
+![Screenshot 2023-11-01 at 2 48 55 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/320a5b07-d883-4de3-bcc6-2a3ced5ee48b)
+
+* Right click the added node and select ‘Convert to Parameter’. Then connect the node to the skin.
+
+![Screenshot 2023-11-01 at 2 49 21 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/772ac387-be9f-49c9-aa35-1e90495ec75e)
+
+![Screenshot 2023-11-01 at 2 49 38 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/56d28e05-cab8-43ca-b09e-b7f7f5e5884c)
+
+* You can change the color by double clicking the big square in the node and selecting a color and clicking OK.
+
+![Screenshot 2023-11-01 at 2 50 03 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/e1a57d6d-458c-4864-9261-a55e4523a39b)
+
+* Press CTRL + S to save the skin. Our model’s color has now been changed.
+
+![Screenshot 2023-11-01 at 2 50 29 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/f112a394-b988-43b9-aa72-4508d790e08f)
+
+Click the Compile button in the top left corner in the blueprint if it is yellow to turn it green.
+
 
 ------------------------
 # D. Setting a Camera
