@@ -2,7 +2,7 @@
 
 * To create a level, navigate to the ‘File’ tab at the top left of the page and select ‘New Level’.
 
-![Uploading Screenshot 2023-10-31 at 4.32.58 PM.png…]()
+![Screenshot 2023-11-01 at 1 56 28 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/4366e24f-de59-4c16-861a-08b716da89d4)
 
 • You will see different level options which will include certain aspects into your level automatically. Since we plan to implement Cesium, we can start with an ‘Empty Level’.
 
