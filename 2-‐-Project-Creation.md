@@ -58,25 +58,48 @@
 
 ![Screenshot 2023-11-01 at 1 39 22 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/eaba9cf8-1e2e-44ec-b17e-5d18cfdba42f)
 
+* Pressing CTRL and spacebar simmultaneously will bring up the Content Browser at the bottom of the screen. This gives you access to all your simulator files for easy access and adding by dragging assets in.
 
+![Screenshot 2023-11-01 at 1 41 11 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/0ea27611-d0b8-40f0-b94e-820cf7629991)
 
+* The ‘Settings’ tab on the upper right side is where you’ll find the world and project settings.
 
+![Screenshot 2023-11-01 at 1 41 52 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/1232c06f-8374-47b7-8545-4226dc9a9820)
 
+Project Settings contains many setting options including ‘Input’. Input is where you define inputs from a device to use as your sim controls.
 
-
-
-
-
-
-
+![Screenshot 2023-11-01 at 1 42 28 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/2ee9a5e8-f58b-4f62-8b42-dafb53cf9cff)
 
 ------------------------
 # C. Basic Controls Overview
 
+* You can interact with your sim by clicking on the display screen and using these button inputs:
+> * Left-click: Select object
+> * Hold Right-click: Pan
+> * Hold Right-click + (W,A,S, or D) to move around
+> * Hold Middle Mouse Button for small movements
+> * You can adjust your travel speed with the camera speed at the top right of the screen.
+
+![Screenshot 2023-11-01 at 1 43 31 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/6f4025a9-dc56-4680-a34e-cb9f61253ca5)
+
 ------------------------
 # D. File Navigation
 
+* You have access to all your files in the file explorer. The image shown should look similar to your project, but not identical as there are additional files present in the example.
 
+* Double clicking on the blue, Unreal Engine Project will launch your project.
 
+![Screenshot 2023-11-01 at 1 44 26 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/18381929-0acb-4bae-84fc-a494e8f37374)
 
+* Clicking on the .sln file will open Visual Studio.
+
+* This is where you will be able to change your blueprints and classes in the C++ code. This is how we will implement physics and aerodynamic models, control systems, and aircraft specifications.
+
+* You can see I have my Aircraft class opened. (My sim’s physics model)
+
+![Screenshot 2023-11-01 at 1 45 06 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/6243d0ff-bfb8-46a8-b9b0-c9889820c68f)
+
+* Going back to your file explorer, in your ‘Content’ folder is where you’ll find all your assets. This is essentially your Content Browser in Unreal Engine from before.
+
+![Screenshot 2023-11-01 at 1 45 35 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/b2334b64-29d7-4010-8512-7f4689f90c56)
 
