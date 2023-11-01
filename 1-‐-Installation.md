@@ -1,4 +1,4 @@
-# Prerequisites
+# A. Prerequisites
 ## For Windows:
 
 ## For Mac: 
@@ -6,7 +6,7 @@
 * Update to the most current version of Xcode using the App Store. The steps below were performed using Xcode 15.0.1.
 
 ------------------------
-# Unreal Engine
+# B. Unreal Engine
 * Go to https://www.unrealengine.com/en-US/
 * Go to the ‘Products’ tab and select ‘Unreal Engine 5’
 
@@ -43,7 +43,7 @@
 ![Screenshot 2023-10-31 at 3 46 54 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/37d6b2c9-d0f0-4978-b744-68b00c2237c8)
 
 ---------------------------------------
-# Cesium Plugin
+# C. Cesium Plugin
 
 * In the Epic Games Launcher, go to the ‘Unreal Engine’ tab on the left side, then ‘Marketplace’ at the top.
 * Search for Cesium in the marketplace
@@ -58,4 +58,4 @@
 * You have now successfully installed the Cesium plugin.
 
 ----------------------------------
-# Visual Studio
+# D. Visual Studio
