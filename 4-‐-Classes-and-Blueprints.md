@@ -95,7 +95,10 @@ Now that we have a parent and child blueprint class. The child vehicle blueprint
 We first need to declare our function in our header file (.h). I’ve created an example function called, ‘Ex_function’. Make sure to add both lines 22 and 23 in your code under the ‘Protected’ category. The ‘Category’ designation on line 22 is the category Unreal will organize your function under in Blueprints, more on that later. Next, define your function, with your parameters defined as the example does.
 Here, x0, y0, and z0 are the inputs, and x1, y1, and z1 are the outputs for the example function, and the & symbol is the address operator in C++.
 
-```void Ex_function(double& x1, double& y1, double& z1, float x0, float y0, float z0);```
+```
+UFUNCTION(BlueprintCallable, Category = "FlightSim")
+void Ex_function(double& x1, double& y1, double& z1, float x0, float y0, float z0);
+```
 
 ![Screenshot 2023-11-01 at 2 14 51 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/20e4e41d-9fb8-4bff-a191-62279d99bab1)
 
