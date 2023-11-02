@@ -104,6 +104,15 @@ void Ex_function(double& x1, double& y1, double& z1, float x0, float y0, float z
 
 * Now open your c++ file (.cpp), and add your function and arguments. In this example, we will change the x, y, and z values by adding 20 to each every time the function is called.
 
+```
+void AAircraft::Ex_function(double& x1, double& y1, double& z1, float x0, float y0, float z0)
+{
+    x1 = x0 + 20;
+    y1 = y0 + 20;
+    z1 = z0 + 20;
+}
+```
+
 ![Screenshot 2023-11-01 at 2 15 37 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/5d9b8d31-8ec1-4827-8217-9fb3899cb489)
 
 * After writing out our function, make sure to close your sim, if open, and save your c++ and header file then rebuild your project. This should take a decent while to finish, if the rebuild finishes within a few seconds, it did not rebuild correctly, so just rebuild again.
