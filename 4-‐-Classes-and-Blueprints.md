@@ -90,7 +90,7 @@
 ------------------------
 # D. Calling C++ Functions
 
-Now that we have a parent and child blueprint class. The child vehicle blueprint can call the functions inside the parent class. To create a function that can be called in blueprints, first open your project’s parent class .cpp and .h file in VS studio or Xcode.
+We now have a parent and child blueprint class. The child vehicle blueprint can call the functions inside the parent class. To create a function that can be called in blueprints, first open your project’s parent class .cpp and .h file in VS studio or Xcode.
 
 We first need to declare our function in our header file (.h). I’ve created an example function called, ‘Ex_function’. Make sure to add both lines 22 and 23 in your code under the ‘Protected’ category. The ‘Category’ designation on line 22 is the category Unreal will organize your function under in Blueprints, more on that later. Next, define your function, with your parameters defined as the example does.
 Here, x0, y0, and z0 are the inputs, and x1, y1, and z1 are the outputs for the example function, and the & symbol is the address operator in C++.
@@ -99,10 +99,11 @@ Here, x0, y0, and z0 are the inputs, and x1, y1, and z1 are the outputs for the 
 UFUNCTION(BlueprintCallable, Category = "FlightSim")
 void Ex_function(double& x1, double& y1, double& z1, float x0, float y0, float z0);
 ```
+* Notice that we have defined a category called "FlightSim". This will be useful within our UE project for finding this function.
 
 ![Screenshot 2023-11-01 at 2 14 51 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/20e4e41d-9fb8-4bff-a191-62279d99bab1)
 
-* Now open your c++ file (.cpp), and add your function and arguments. In this example, we will change the x, y, and z values by adding 20 to each every time the function is called.
+* Now open your C++ file (.cpp), and add your function and arguments. In this example, we will change the x, y, and z values by adding 20 to each every time the function is called.
 
 ```
 void AAircraft::Ex_function(double& x1, double& y1, double& z1, float x0, float y0, float z0)
@@ -125,15 +126,15 @@ In Visual Studio, rebuild by right clicking the name of your sim on the right-ha
 
 ![Screenshot 2023-11-01 at 2 18 38 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/8a9f9f74-ed82-4546-a976-8350eac4bf00)
 
-In Xcode, rebuild by selecting Product -> Build.
+* In Xcode, rebuild by selecting Product -> Build.
 
 ![Screenshot 2023-11-02 at 11 40 52 AM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/cdab25bf-ed11-4475-b1fe-8752fcc9f9ad)
 
-* Once the rebuild is complete, you can open your Unreal sim and open your vehicle blueprint. 
+* Once the rebuild is complete, you can open your Unreal sim and open your vehicle blueprint. You can do this by right-clicking on your vehicle pawn (F-16) on the right-hand side of the main screen, and selecting "Edit".
 
 ![Screenshot 2023-11-03 at 10 00 17 AM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/0b21b672-0df2-4442-bd5e-b9d81ebf89bf)
 
-Right click and either search for your function name or the ‘Flight sim’ category that we defined before.
+* Right click on the blueprint background and either search for your function name or the ‘Flight sim’ category that we defined in the C++ code.
 
 ![Screenshot 2023-11-01 at 2 19 52 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/dbcbe905-cdba-49dd-9660-56a743263c0e)
 
@@ -153,7 +154,7 @@ Right click and either search for your function name or the ‘Flight sim’ cat
 
 * Remember you must rebuild your Visual Studio or Xcode project every time you alter your C++ or header file.
 
-* Running your project should now look like this:
+* Running your project should now look something like this:
 
 ![Screenshot 2023-11-01 at 2 22 41 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/bff932bf-6ba3-4987-94e7-6980d9bca46c)
 
@@ -161,9 +162,23 @@ Right click and either search for your function name or the ‘Flight sim’ cat
 ------------------------
 # E. Example Tick Function
 
-Let’s create a function that moves the vehicle forward incrementally by some distance every time tick. Unreal Engine defaults to centimeters for its units. We will setup a function that is called every time tick and modifies the location of the vehicle.
+Let’s create a function that moves the vehicle forward incrementally by some distance every time tick. Unreal Engine defaults to centimeters for its units. We will create a function that is called every time tick and modifies the location of the vehicle.
 
-Let’s open our c++ file to implement our function. We will setup a function that is called ‘move_forward’ with the input ‘A’, which will be our amplitude, along with the input ‘loc’ which is the current location of our vehicle. The function will have the output ‘delta’ which is our changed location. The function is shown below along with the associated header file.
+Let’s open our c++ file to implement our function. We will create a function that is called ‘move_forward’ with the input ‘A’, which will be our amplitude, along with the input ‘loc’ which is the current location of our vehicle. The function will have the output ‘delta’ which is our changed location. The function is shown below along with the associated header file.
+
+Header file code:
+```
+    UFUNCTION(BlueprintCallable, Category = "FlightSim")
+    void move_forward(float& delta, float loc, float A);
+```
+
+CPP code:
+```
+void AAircraft::move_forward(float& delta, float loc, float A)
+{
+    delta = A + loc;
+}
+```
 
 ![Screenshot 2023-11-01 at 2 24 36 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/3b142e5a-439a-45fd-b8ee-1abbf7f721f0)
 
