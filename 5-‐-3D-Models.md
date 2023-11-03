@@ -94,4 +94,27 @@ Click the Compile button in the top left corner in the blueprint if it is yellow
 # D. Setting a Camera
 * Next, we will setup your camera view for your vehicle. Open your vehicle blueprint, and navigate to the 'Viewport' tab 
 
-* 
+![Screenshot (745)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/c8026f67-a881-44d8-b3f7-12a2ec9b8f45)
+
+* Click on the Add button and add both a 'Spring Arm', then 'Camera'.
+
+![Screenshot (746)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/7e04e155-bd5f-40a5-be07-2ab6f9b84594)
+![Screenshot (747)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/f3144cef-70de-4c67-b948-7fd175224a24)
+
+* The camera asset needs to be a component of the spring arm, drag the camera onto the spring arm to do this. The spring arm should have a dropdown arrow to its left if done correctly.
+
+![Screenshot (748)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/e682eb23-643c-4bb8-b71f-fedb6309b280)
+
+* Next, click on your camera asset, this should display the origin of the camera in the viewport to show where the camera is. 
+
+![Screenshot (749)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/6b2fa3af-8a0f-4a01-92d7-032088fa1363)
+
+* Use the transformations in the right-hand window to orient the camera for the desired view.
+
+![Screenshot (750)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/cb6923a1-b928-40b3-9fe5-c00bd1aaa025)
+
+* Save and compile your blueprint. Now when the level possesses the model when the simulation is ran (see corresponding section), the view will default to our camera view.
+
+![Screenshot (751)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/30ea4ce0-3617-4c99-9773-7961b5f170d8)
+
+
