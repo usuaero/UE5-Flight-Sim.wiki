@@ -92,3 +92,6 @@ Click the Compile button in the top left corner in the blueprint if it is yellow
 
 ------------------------
 # D. Setting a Camera
+* Next, we will setup your camera view for your vehicle. Open your vehicle blueprint, and navigate to the 'Viewport' tab 
+
+* 
