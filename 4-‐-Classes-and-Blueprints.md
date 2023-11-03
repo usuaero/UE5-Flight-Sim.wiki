@@ -115,8 +115,7 @@ void AAircraft::Ex_function(double& x1, double& y1, double& z1, float x0, float 
 
 ![Screenshot 2023-11-01 at 2 15 37 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/5d9b8d31-8ec1-4827-8217-9fb3899cb489)
 
-* After writing out our function, make sure to close your sim, if open, and save your c++ and header file then rebuild your project. This should take a decent while to finish, if the rebuild finishes within a few seconds, it did not rebuild correctly, so just rebuild again.
-
+* After writing out our function, make sure to close your sim, if open, and save your C++ and header file. Then rebuild your project. This should take a decent while to finish, if the rebuild finishes within a few seconds, it did not rebuild correctly, so just rebuild again.
 
 In Visual Studio, rebuild by right clicking the name of your sim on the right-hand window and select ‘Rebuild’. The terminal window at the bottom will show the message shown when complete.
 
@@ -126,7 +125,15 @@ In Visual Studio, rebuild by right clicking the name of your sim on the right-ha
 
 ![Screenshot 2023-11-01 at 2 18 38 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/8a9f9f74-ed82-4546-a976-8350eac4bf00)
 
-* Once the rebuild is complete, you can open your Unreal sim and open your vehicle blueprint. Right click and either search for your function name or the ‘Flight sim’ category that we defined before.
+In Xcode, rebuild by selecting Product -> Build.
+
+![Screenshot 2023-11-02 at 11 40 52 AM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/cdab25bf-ed11-4475-b1fe-8752fcc9f9ad)
+
+* Once the rebuild is complete, you can open your Unreal sim and open your vehicle blueprint. 
+
+![Screenshot 2023-11-03 at 10 00 17 AM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/0b21b672-0df2-4442-bd5e-b9d81ebf89bf)
+
+Right click and either search for your function name or the ‘Flight sim’ category that we defined before.
 
 ![Screenshot 2023-11-01 at 2 19 52 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/dbcbe905-cdba-49dd-9660-56a743263c0e)
 
