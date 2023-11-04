@@ -21,7 +21,7 @@
 
 ![Screenshot 2023-11-01 at 1 47 42 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/f130d573-4458-4606-8e52-7092ea2cd66b)
 
-* Under ‘Default Maps’, you can then specify which map for the editor to open on startup from the ‘Editor Startup Map’ dropdown menu along with the default game level under ‘Game Default Map’.
+* Under ‘Default Maps’, you can then specify which map for the editor to open on startup from the ‘Editor Startup Map’ dropdown menu along with the default game level under ‘Game Default Map’. Make sure to close the menu window when finished as changes in the Project Settings menu are only saved/implemented when the window is closed.
 
 ![Screenshot 2023-11-01 at 1 48 09 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/bc5e184c-c3cb-4b5b-b75e-2aae6a36f2e1)
 
