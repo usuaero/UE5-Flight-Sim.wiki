@@ -41,9 +41,7 @@ There are also many website that can be used to perform the conversion. For exam
 
 ![Screenshot 2023-11-01 at 2 44 22 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/81d7eaee-2066-412a-861a-939b8c70b484)
 
-* Once it appears in that folder, double-click on the image of the F-16 in that folder to edit and view the model.
-
-* Select the viewport tab to see the model in the blueprint.
+* Once it appears in that folder, open your vehicle blueprint and click on the Viewport tab towards the top. Then, drag the model into the blueprint viewport window. You should now see the model.
 
 ![Screenshot 2023-11-01 at 2 46 15 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/22b746d3-172a-4da6-9226-e5e77b505320)
 
