@@ -10,7 +10,7 @@
 * This will create a new Unreal Engine project.
 
 ## Note for Windows/Visual Studio Users:
-> * If the project screen freezes or gives an error message, open it in Visual Studio by the link on the error message or using the file in the project’s file explorer (covered more in “File Navigation” section)
+> * This will take some time to create. Be patient. If after a couple minutes the project screen freezes or gives an error message, open it in Visual Studio by the link on the error message or using the file in the project’s file explorer (covered more in “File Navigation” section)
 
 ![Screenshot 2023-10-31 at 3 57 41 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/7a6e239c-5034-4f1c-975d-0ad2c9247f4b)
 
