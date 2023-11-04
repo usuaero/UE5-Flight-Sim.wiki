@@ -45,10 +45,35 @@ There are also many website that can be used to perform the conversion. For exam
 
 ![Screenshot 2023-11-01 at 2 46 15 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/22b746d3-172a-4da6-9226-e5e77b505320)
 
-* We can change aspects of the model such as scale, rotation, and location from the details menu on the right side after clicking on the model.
-
 ------------------------
-# B. Scaling and Rotating
+# B. Scaling, Rotating, and Origin
+
+* It's likely your vehicle was imported at the wrong size and orientation with a wrong origin.
+* First, let's look at the model's scale and orientation.
+
+## Scale and Orientation
+* We can change aspects of the model such as scale, rotation, and location from the details menu on the right side after clicking on the model.
+* We will implement the traditional aircraft coordinate system with a reversed z axis. This results in a positive X-axis out the nose of the aircraft, positive Y-axis out the right wing, and positive Z-axis pointing upwards.
+* This specific F-16 model needs to be scaled and rotated to be oriented with the coordinate system in the lower-left corner of the screen. This model is giant and needs to be scaled to something more reasonable, around 1%. The model also needs to be rotated 90 deg in the x(roll) axis, and -90 deg in the z(yaw) axis. 
+
+![Screenshot (11)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/1a8d3657-8c19-42b5-832c-a1b937216996)
+
+## Origin Location
+* Unfortunately, Unreal Engine doesn't have an easy built in way to choose the origin of your model, however, there is a work around. We will need to import a Scene object by searching for 'Scene' in the Add tab on the left side.
+
+![Screenshot (7)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/92652744-6eb2-478d-800b-47fee1aa7afa)
+
+* Next, drag your model asset into the Scene object. This will make the model a component of the Scene as shown by the now present dropdown arrow to the left of the Scene object.
+
+![Screenshot (8)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/2e84a5e2-9908-4206-917d-1439057e286e)
+
+* We can now adjust our model's origin by clicking on the model and changing the Transform Location on the left window. Adjust this origin to the CG of the aircraft. For demonstration sake for this model, a change of -120 in the X direction and -20 in the Z direction will get us in the ballpark. Make sure you are changing the location of the model and not the Scene asset.
+
+![Screenshot (12)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/d640dc94-a86f-4fad-a8b1-14dfb2a6924e)
+
+* Now, when you select the Scene asset, the origin should show around the CG.
+
+![Screenshot (13)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/2b91b94a-ee7f-4ba5-94f5-1f19c62f81df)
 
 ------------------------
 # C. Model Appearance
