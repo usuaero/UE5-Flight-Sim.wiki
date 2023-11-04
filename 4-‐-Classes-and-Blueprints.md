@@ -50,6 +50,14 @@
 
 ![Screenshot 2023-11-01 at 2 04 34 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/f30ca183-45c4-4e22-86a7-9694c69dca77)
 
+* We can now add this vehicle blueprint to our level by going to our level and opening the Content Browser with Ctrl + Spacebar. Navigate to the Blueprints folder and drag your created blueprint into the level. You'll now see your blueprint asset listed in the left-hand window
+
+![Screenshot (17)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/475b76b7-a6e3-4650-8c94-502ad9d57595)
+
+![Screenshot (18)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/cafb3d50-a8fa-45c8-974b-9f245783a6c1)
+
+* Now create a vehicle model and camera view in your vehicle blueprint before proceeding with the following sections (Complete the 5- 3D Models section now).
+
 ------------------------
 # C. Model Possession
 
