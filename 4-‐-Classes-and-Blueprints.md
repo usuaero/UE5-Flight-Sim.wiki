@@ -62,7 +62,7 @@
 ------------------------
 # C. Model Possession
 
-* After importing a model into your blueprint (see related section), we must tell the sim that this is our vehicle we want to control.
+* After creating a vehicle model and camera view in our blueprint (see 5- 3D Models section), we must tell the sim that this is our vehicle we want to control.
 
 * To do that, navigate to the blueprints tab at the top -left and select ‘Open Level Blueprint’.
 
@@ -88,7 +88,7 @@
 
 ![Screenshot 2023-11-01 at 2 10 58 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/7b3a03dc-4d75-48eb-b65c-1d74c01c3a81)
 
-* Remember to always Compile your blueprints after making changes. If the Compile button is yellow, recompile to make it green.
+* Remember to always Compile your blueprints after making changes. If the Compile button is yellow, recompile to make it green. Saving the blueprint is also a good idea but not required to observe the changes when the sim is ran.
 
 ![Screenshot 2023-11-01 at 2 11 43 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/c808a4c2-cb39-46b6-a825-2e4450c6a5f8)
 
