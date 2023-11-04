@@ -14,9 +14,9 @@ This section will cover how to setup inputs to create events inside blueprints. 
 
 ![Screenshot (23)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/c610b3c4-c5c3-4b05-9fdd-b83f37cb6e1a)
 
-* We will repeat this same procedure for the Elevator, Rudder, and Throttle as shown.
+* We will repeat this same procedure for the Elevator, Rudder, and Throttle as shown. The scale value can be changed to adjust the scale and direction of the input.
 
-![Screenshot (24)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/ce2cbb39-0d15-4a65-9d6c-b49c4f77f1c2)
+![Screenshot (29)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/e75b436d-7113-4d52-8fd7-1d1be41a50b0)
 
 * We can now go to our vehicle blueprint, where we can now search and add our new event input nodes.
 
