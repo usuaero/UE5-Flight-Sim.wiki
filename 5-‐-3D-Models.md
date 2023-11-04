@@ -54,9 +54,9 @@ There are also many website that can be used to perform the conversion. For exam
 ## Scale and Orientation
 * We can change aspects of the model such as scale, rotation, and location from the details menu on the right side after clicking on the model.
 * We will implement the traditional aircraft coordinate system with a reversed z axis. This results in a positive X-axis out the nose of the aircraft, positive Y-axis out the right wing, and positive Z-axis pointing upwards.
-* This specific F-16 model needs to be scaled and rotated to be oriented with the coordinate system in the lower-left corner of the screen. This model is giant and needs to be scaled to something more reasonable, around 1%. The model also needs to be rotated 90 deg in the x(roll) axis, and -90 deg in the z(yaw) axis. 
+* This specific F-16 model needs to be scaled and rotated to be oriented with the coordinate system in the lower-left corner of the screen. This model is giant and needs to be scaled to something more reasonable, around 5%. The model also needs to be rotated 90 deg in the x(roll) axis, and -90 deg in the z(yaw) axis. 
 
-![Screenshot (11)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/1a8d3657-8c19-42b5-832c-a1b937216996)
+![Screenshot (14)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/8f3fe5e9-dc07-49a7-9cf5-1663c8d2dc69)
 
 ## Origin Location
 * Unfortunately, Unreal Engine doesn't have an easy built in way to choose the origin of your model, however, there is a work around. We will need to import a Scene object by searching for 'Scene' in the Add tab on the left side.
@@ -67,9 +67,9 @@ There are also many website that can be used to perform the conversion. For exam
 
 ![Screenshot (8)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/2e84a5e2-9908-4206-917d-1439057e286e)
 
-* We can now adjust our model's origin by clicking on the model and changing the Transform Location on the left window. Adjust this origin to the CG of the aircraft. For demonstration sake for this model, a change of -120 in the X direction and -20 in the Z direction will get us in the ballpark. Make sure you are changing the location of the model and not the Scene asset.
+* We can now adjust our model's origin by clicking on the model and changing the Transform Location on the left window. Adjust this origin to the CG of the aircraft. For demonstration sake for this model, a change of -550 in the X direction and -100 in the Z direction will get us in the ballpark. Make sure you are changing the location of the model and not the Scene asset.
 
-![Screenshot (12)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/d640dc94-a86f-4fad-a8b1-14dfb2a6924e)
+![Screenshot (15)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/1e9303e1-ec3e-4939-b2b0-80686c4166c7)
 
 * Now, when you select the Scene asset, the origin should show around the CG.
 
@@ -84,7 +84,7 @@ There are also many website that can be used to perform the conversion. For exam
 
 ![Screenshot 2023-11-01 at 2 47 30 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/b15bce7f-666e-47c3-9d73-af5d288d6ace)
 
-* Go back to the ‘Materials’ section in our model detail window and select our new material from the drop-down menu.
+* Navigate to the ‘Materials’ section in our model detail window and select our new material from the drop-down menu.
 
 ![Screenshot 2023-11-01 at 2 48 02 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/1a2bb812-d7ca-42ef-a1e1-9b47d1b1185c)
 
