@@ -139,9 +139,9 @@ In Visual Studio, rebuild by right clicking the name of your sim on the right-ha
 
 ![Screenshot 2023-11-02 at 11 40 52 AM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/cdab25bf-ed11-4475-b1fe-8752fcc9f9ad)
 
-* Once the rebuild is complete, you can open your Unreal sim and open your vehicle blueprint. You can do this by right-clicking on your vehicle pawn (F-16) on the right-hand side of the main screen, and selecting "Edit".
+* Once the rebuild is complete, you can open your Unreal sim and open your vehicle blueprint. You can do this by clicking the "Edit F16" link to the right of the blueprint asset.
 
-![Screenshot 2023-11-03 at 10 00 17 AM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/0b21b672-0df2-4442-bd5e-b9d81ebf89bf)
+![Screenshot (19)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/9c2d06ca-be52-48b5-bfb3-31a5dfa7bca6)
 
 * Right click on the blueprint background and either search for your function name or the ‘Flight sim’ category that we defined in the C++ code.
 
@@ -193,11 +193,11 @@ void AAircraft::move_forward(float& delta, float loc, float A)
 
 Rebuild the project and open the vehicle blueprint. We will insert our function node along with the ‘Get Actor Location’ and ‘Set Actor Location’ nodes. These nodes utilize vector variable types, therefore, to modify a single value of the vector, we must break it up. So, search for the ‘Break Vector 3f’ node and connect to the ‘Get Actor Location’ node.
 
-Connect the vector element you want to modify to your function; this depends on how your vehicle is oriented. In my coordinate system in the sim, y is the forward direction and will be the one I will modify.
+Connect the vector element you want to modify to your function; this depends on how your vehicle is oriented. In my coordinate system in the sim, x is the forward direction and will be the one I will modify.
 
 After modifying the vector element, we must combine it back into the vector. So, search for ‘Make Vector’. Combine the elements together and connect to the ‘Set Actor Location’ node. We will define our amplitude A on the function node itself and connect the blueprint as shown.
 
-![Screenshot 2023-11-01 at 2 25 38 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/75b3040d-29c8-4f1e-8367-6f05a8239b00)
+![Screenshot (20)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/8124411e-e0d3-4d69-95f2-af5ce4aa75c7)
 
 We will compile the blueprint and run the sim. Seeing that our vehicle moves increasingly by A with every time step.
 
