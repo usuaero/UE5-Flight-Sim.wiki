@@ -62,8 +62,8 @@ Note that you may not be able to see any terrain imagery in your main view yet.
 ![Screenshot 2023-11-01 at 1 54 02 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/665c07c3-f23b-465e-8b00-7d576ef9f484)
 
 NOTES: 
-    *Depending on the terrain that is loaded, your view may be under the ground. Simply fly above the map using the controls discussed in the Basic Controls Overview section
-    * Remember to save your level from the menu or with CTRL + S
+*Depending on the terrain that is loaded, your view may be under the ground. Simply fly above the map using the controls discussed in the Basic Controls Overview section
+* Remember to save your level from the menu or with CTRL + S
 
 
 
