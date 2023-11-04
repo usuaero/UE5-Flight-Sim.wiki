@@ -56,6 +56,7 @@
 
 ![Screenshot (18)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/cafb3d50-a8fa-45c8-974b-9f245783a6c1)
 
+* You can adjust your blueprint vehicle location using the Transform values on the details window when you select your blueprint to adjust where your model starts (this is temporary as we will define our initial location as an input in our code).
 * Now create a vehicle model and camera view in your vehicle blueprint before proceeding with the following sections (Complete the 5- 3D Models section now).
 
 ------------------------
