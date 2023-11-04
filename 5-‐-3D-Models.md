@@ -136,7 +136,7 @@ Click the Compile button in the top left corner in the blueprint if it is yellow
 
 ![Screenshot (750)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/cb6923a1-b928-40b3-9fe5-c00bd1aaa025)
 
-* Save and compile your blueprint. Now when the level possesses the model when the simulation is ran (see corresponding section), the view will default to our camera view.
+* Save and compile your blueprint. Now when the level possesses the model when the simulation is ran (complete Model Possession section), the view will default to our camera view.
 
 ![Screenshot (751)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/30ea4ce0-3617-4c99-9773-7961b5f170d8)
 
