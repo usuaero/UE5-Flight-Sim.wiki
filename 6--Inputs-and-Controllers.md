@@ -34,7 +34,7 @@ This section will cover how to setup inputs to create events inside blueprints. 
 
 ![Screenshot (28)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/22e34922-ad36-4d12-96d4-675589cb16a9)
 
-* We can compile and run our sim. By pressing the respective input keys the vehicle should rotate. The speed and direction of the rotation can be altered in the blueprint or in the Inputs settings.
+* We can compile and run our sim. By pressing the respective input keys the vehicle should rotate, however, probably not in the way we'd expect an aircraft to rotate. This blueprint is only rotating the vehicle around the axes and not updating the aircraft states and respective axes. The speed and direction of the rotation can be altered in the blueprint or in the Inputs settings.
 
 Tip:
 * You can organize your blueprints by adding comment boxes as seen in the above image. To do this, highlight the nodes you want and press 'c'.
