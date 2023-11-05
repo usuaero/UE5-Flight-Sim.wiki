@@ -24,8 +24,25 @@ This section will cover how to setup inputs to create events inside blueprints. 
 ![Screenshot (26)](https://github.com/usuaero/UE5-Flight-Sim/assets/130498164/db16f654-21b7-4c3c-8544-ef6d05bebcab)
 
 ------------------------
-# B. Controller Setup
+# B. Controller Setup **NOT FINISHED**
+This section will cover how to setup our input controllers. This section should be taken as a general guide as each different controller will be different. A generic overview of the steps are below, followed by examples for a flight stick HOTAS, a PS4 controller, and an RC transmitter.
 
+1. Checking your device
+First, connect your device to your pc either through a USB port or bluetooth, then open the device manager. Your controller should show up as a 'HID-compliant game controller' under the 'Human Interface Devices' category. This can be hard to spot as it will more than likely not display the name of your device. If your device doesn't show up in the 'Human Interface Devices' category, or at all, you may need to download specific drivers for your device from the manufacturer. 
+
+2. Obtain the device's hardware and model numbers.
+Once you have found your device in the device manager, right-click and open the properties. Navigate to the Details tab and select 'Hardware Ids' from the dropdown. We are looking for the Vendor and Product ID marked as VID and PID respectively, each usually a four character code.
+
+3. Add Raw Input Plugin
+Enable the Raw Input Plugin in Unreal Engine. This is done the same way as Cesium, by opening the 'Plugins' window in the 'Settings' and searching for 'Raw Input'. This plugin takes the raw data from your input device and converts it into information for Unreal Engine to use. 
+
+4. Raw Input Setup
+Open your Project Settings and scroll down to the now visible Raw Input section under 'Plugins'. Here we will paste in our Hardware IDs to tell the plugin to lock on this device. Click the plus sign and add your IDs proceeded by a '0x'. Ex: for a VID of 044F, we would input '0x044F'. This will automatically populate Axis and Button elements based on what the plugin guesses how the devices are setup, usually this is always wrong. 
+
+5. Axis Configuration
+This step is the tricky part. First let's define what we are looking at. Each Index under the Axis and Button Properties corresponds to an interpreted input. This is the input from the device. For example, Index[0] is the first input axis the plugin recognizes from the controller. We then tell Unreal Engine what this input should be "known' as. If we define the Index[0] axis property as the 'GenericUSBController Axis 1', Unreal Engine will create an input 'GenericUSBController Axis 1' from the value obtained from the Index[0] data. This would be the same as naming the Index[0] key on the keyboard as 'A' or any other key. The problem now comes that we don't know what Index[0] actually is. Index[0] for a keyboard could be any key, which we need to figure out. A way to do this is to setup a simple blueprint to test what input is doing what.
+
+Let's focus on Axis Properties first. Each controller will have a number of different axes for each input interpolated by the plugin; We need to decipher what axis is what.
 
 ------------------------
 # C. Example: Rotating with Inputs
