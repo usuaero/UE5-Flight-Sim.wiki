@@ -9,7 +9,7 @@
 
 * This will create a new Unreal Engine project.
 
-## Note for Windows/Visual Studio Users:
+## Windows/Visual Studio Users:
 > * This will take some time to create. Be patient. If after a couple minutes the project screen freezes or gives an error message, open it in Visual Studio by the link on the error message or using the file in the project’s file explorer (covered more in “File Navigation” section)
 
 ![Screenshot 2023-10-31 at 3 57 41 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/7a6e239c-5034-4f1c-975d-0ad2c9247f4b)
@@ -30,8 +30,18 @@
 
 ![Screenshot 2023-10-31 at 4 00 48 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/4e421b73-4e8d-47a2-8fab-473a14ddbb6a)
 
-## Note for Mac Users:
-* Xcode should automatically start and run some compilations/scripts. Once this is complete, Xcode should be linked to your project successfully.
+## Mac/Xcode Users:
+> * Xcode should automatically start and set up the project files. This should take awhile, perhaps 10-20 minutes. You can see what Xcode is working on in the top right-hand corner of the center screen.
+
+![Screenshot 2023-11-04 at 9 23 00 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/b21e84c9-0a55-4047-ad9b-b791454a87f1)
+
+> * Once Xcode says "Ready" you can build the project by selecting Product -> Build.
+
+![Screenshot 2023-11-04 at 9 45 45 PM](https://github.com/usuaero/UE5-Flight-Sim/assets/7909175/38b3756f-2f11-4422-99d1-462b1c25f609)
+
+> * Once this is complete, Xcode should be linked to your project successfully. You can now close Xcode and the UE project. You will need to open and edit both of these in the future.
+> * You can open the UE project by double-clicking the .uproject file in the project folder.
+> * You can open the Xcode project by double-clicking the (Mac).xcworkspace file in the project folder. 
 
 ## All Users:
 
